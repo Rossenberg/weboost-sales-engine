@@ -1,4 +1,4 @@
-name = "weboost-dashboard"
+name = "fmcsa-dashboard"
 main = "src/index.js"
 compatibility_date = "2026-09-01"
 

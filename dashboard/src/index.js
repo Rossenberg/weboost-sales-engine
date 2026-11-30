@@ -1,4 +1,4 @@
-// WeBoost Sales Engine dashboard: login, read-only analytics over D1, approve/reject actions,
+// FMCSA Sales Engine dashboard: login, read-only analytics over D1, approve/reject actions,
 // AI-training rules, and a token-protected sync API for the local Python pipeline.
 import PAGE from "./ui.html";
 import LOGIN from "./login.html";
